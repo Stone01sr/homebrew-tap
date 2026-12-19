@@ -1,6 +1,6 @@
 cask "agentcalendar" do
-  version "0.1.0"
-  sha256 "8d22ab6c72e3dd60f34ef62fb8124cb44cf4ad41b048088c263f689296aa77c7"
+  version "0.2.0"
+  sha256 "30feea08f080831240a89664d6bc2876e387393adbb6ec6aa7070fca090a6c3f"
 
   url "https://github.com/Stone01sr/AgentCalendar/releases/download/v#{version}/AgentCalendar-#{version}-universal.zip"
   name "AgentCalendar"
